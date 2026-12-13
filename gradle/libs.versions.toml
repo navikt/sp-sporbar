@@ -1,7 +1,7 @@
 [versions]
 ktor = "3.6.2"
 tbdLibs = "20261210.0930"
-sykepengerGradlePlugins = "20261209.1504"
+sykepengerGradlePlugins = "20261213.0949"
 
 [libraries]
 ktor-client-apache = { module = "io.ktor:ktor-client-apache", version.ref = "ktor" }
@@ -23,4 +23,4 @@ jsonassert = "org.skyscreamer:jsonassert:1.5.3"
 mockk = "io.mockk:mockk:1.14.13"
 
 [plugins]
-sykepenger-deployable = { id = "no.nav.sykepenger.deployable", version.ref = "sykepengerGradlePlugins" }
+sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }

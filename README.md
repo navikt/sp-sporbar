@@ -1,8 +1,10 @@
 # Sporbar
 
-![Bygg og deploy](https://github.com/navikt/helse-sporbar/workflows/Bygg%20og%20deploy/badge.svg)
+[![Actions Status](https://github.com/navikt/sp-sporbar/actions/workflows/main.yml/badge.svg)](https://github.com/navikt/sp-sporbar/actions)
 
 Gjør hendelser fra Spleis om til meldinger om vedtak, utbetalinger og status på behandlinger, og deler dem med andre team.
+
+Imaget heter `sp-sporbar` som repoet, men Nais-applikasjonen heter av historiske grunner `sporbar` og ikke `sp-sporbar`.
 
 ## Hva appen gjør
 
@@ -33,15 +35,15 @@ meldingene:
 
 #### tbd.vedtak
 
-JSON Schema for vedtak ([view](https://json-schema.app/view/%23?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnavikt%2Fhelse-sporbar%2Fmain%2Fsrc%2Ftest%2Fresources%2Fjson-schema%2Ftbd.vedtak__fattet.json) | [raw](src/test/resources/json-schema/tbd.vedtak__fattet.json))
+JSON Schema for vedtak ([view](https://json-schema.app/view/%23?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnavikt%2Fsp-sporbar%2Fmain%2Fsrc%2Ftest%2Fresources%2Fjson-schema%2Ftbd.vedtak__fattet.json) | [raw](src/test/resources/json-schema/tbd.vedtak__fattet.json))
 
 JSON Schema for annullert vedtak ([raw](src/test/resources/json-schema/tbd.vedtak__annullert.json))
 
 #### tbd.utbetaling
 
-JSON Schema for utbetaling ([view](https://json-schema.app/view/%23?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnavikt%2Fhelse-sporbar%2Fmain%2Fsrc%2Ftest%2Fresources%2Fjson-schema%2Ftbd.utbetaling.json) | [raw](src/test/resources/json-schema/tbd.utbetaling.json))
+JSON Schema for utbetaling ([view](https://json-schema.app/view/%23?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnavikt%2Fsp-sporbar%2Fmain%2Fsrc%2Ftest%2Fresources%2Fjson-schema%2Ftbd.utbetaling.json) | [raw](src/test/resources/json-schema/tbd.utbetaling.json))
 
-JSON Schema for annullering ([view](https://json-schema.app/view/%23?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnavikt%2Fhelse-sporbar%2Fmain%2Fsrc%2Ftest%2Fresources%2Fjson-schema%2Ftbd.utbetaling__annullering.json) | [raw](src/test/resources/json-schema/tbd.utbetaling__annullering.json))
+JSON Schema for annullering ([view](https://json-schema.app/view/%23?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnavikt%2Fsp-sporbar%2Fmain%2Fsrc%2Ftest%2Fresources%2Fjson-schema%2Ftbd.utbetaling__annullering.json) | [raw](src/test/resources/json-schema/tbd.utbetaling__annullering.json))
 
 ## Oppgradering av gradle wrapper
 Finn nyeste versjon av gradle her: https://gradle.org/releases/
