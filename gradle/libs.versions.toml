@@ -1,6 +1,6 @@
 [versions]
 ktor = "3.6.2"
-tbdLibs = "20261210.0930"
+tbdLibs = "20261213.0952"
 sykepengerGradlePlugins = "20261213.0949"
 
 [libraries]
