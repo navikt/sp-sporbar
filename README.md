@@ -18,7 +18,7 @@ Imaget heter `sp-sporbar` som repoet, men Nais-applikasjonen heter av historiske
 - **Henter** fødselsnummer og aktør-id fra Speed, søknader og inntektsmeldinger fra Spedisjon, behandlingen fra Spleis (`spleis-api`), forsikringsopplysninger fra sp-forsikring og graderte andre ytelser fra sp-andre-ytelser.
 - **Sender** på topicene `tbd.vedtak`, `tbd.utbetaling` og `tbd.sis`. Topicene er definert i [`.nais/`](.nais), og der står det også hvilke apper som har lesetilgang. Blant dem er Spøkelse, `spinnsyn-backend` (Flex) og datavarehuset.
 
-Denne appen må ikke forveksles med [spre-sykmeldt](https://github.com/navikt/helse-spre/tree/main/sykmeldt).
+Denne appen må ikke forveksles med [spre-sykmeldt](https://github.com/navikt/sp-spre/tree/main/sykmeldt).
 
 ## Tilgang til topicene
 
