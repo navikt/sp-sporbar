@@ -1,7 +1,7 @@
 [versions]
 ktor = "3.6.2"
 tbdLibs = "20261213.0952"
-sykepengerGradlePlugins = "20261213.1900"
+sykepengerGradlePlugins = "20261214.0829"
 
 [libraries]
 ktor-client-apache = { module = "io.ktor:ktor-client-apache", version.ref = "ktor" }
