@@ -1,5 +1,5 @@
 [versions]
-ktor = "3.6.2"
+ktor = "3.6.3"
 tbdLibs = "20261213.0952"
 sykepengerGradlePlugins = "20261214.0829"
 
